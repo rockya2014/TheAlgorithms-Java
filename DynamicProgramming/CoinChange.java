@@ -25,6 +25,10 @@ public class CoinChange {
      **/
     public static int change(int[] coins, int amount) {
 
+        if(amount<0&& coins==null||coins.length==0)
+        {
+            return 0;
+        }
         int[] combinations = new int[amount + 1];
         combinations[0] = 1;
 

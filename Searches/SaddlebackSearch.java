@@ -59,11 +59,16 @@ public class SaddlebackSearch {
      *
      * @param args Command line arguments
      */
-    public static void main(String[] args) {
-        // TODO Auto-generated method stub
+    public static void main(String[] args)
+    {
         Scanner sc = new Scanner(System.in);
         int arr[][];
         int i, j, rows = sc.nextInt(), col = sc.nextInt();
+        if(rows<=0 || col<=0)
+        {
+            System.out.println("Invalid Input");
+            return;
+        }
         arr = new int[rows][col];
         for (i = 0; i < rows; i++) {
             for (j = 0; j < col; j++) {

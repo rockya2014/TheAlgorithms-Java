@@ -27,6 +27,9 @@ class BalancedBrackets {
      * @return
      */
     static boolean is_balanced(String s) {
+        if (s == null || s.length() % 2 != 0) {
+            return false;
+        }
         Stack<Character> bracketsStack = new Stack<>();
         char[] text = s.toCharArray();
         for (char x : text) {
@@ -82,8 +85,9 @@ class BalancedBrackets {
             if (is_balanced(s)) {
                 System.out.println(s + " is balanced");
             } else {
-                System.out.println(s + " ain't balanced");
+                System.out.println(s + " isn't balanced");
             }
+            in.close();
         }
     }
 }
